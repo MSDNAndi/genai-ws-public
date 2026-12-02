@@ -16,3 +16,10 @@ out/
 !.env.example
 !**/.env.example
 !.devcontainer/workshop.env
+
+# never commit keys: the attendee key list lives only in ../provision (outside this repo)
+attendee-keys*.csv
+*keys*.csv
+*.pem
+*.pfx
+*.key
